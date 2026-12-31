@@ -9,9 +9,10 @@ Freenove FNK0104B. It suits the [SolidPing display](https://github.com/solidping
 
 | Version | File | Changes |
 |---|---|---|
+| 1.1.0 | [esp32-s3-display-case-v1.1.0.3mf](esp32-s3-display-case-v1.1.0.3mf), or [the front only](esp32-s3-display-case-v1.1.0-front-only.3mf) | The window is centred on the lit area of the screen and hides the black band next to it. The rear shell is the same as in 1.0.0: to upgrade, print the front only. |
 | 1.0.0 | [esp32-s3-display-case-v1.0.0.3mf](esp32-s3-display-case-v1.0.0.3mf) | First version |
 
-Status: checked on the 3D model only. It has not been printed yet, so the fit of the clips is still to be confirmed.
+Status: 1.0.0 has been printed and assembled. 1.1.0 is checked on the 3D model only and has not been printed yet.
 
 ## Print
 
@@ -36,6 +37,7 @@ under CC BY-NC-SA. Changes from the original:
 - The USB-C opening and the battery switch are on the other side: on the right, seen from the front.
 - 4 pins hold the board, in place of the screws and the threaded inserts. The screw holes are closed.
 - 4 clips hold the front.
+- The window is smaller, bevelled, and centred on the lit area of the screen.
 - The project uses a PLA profile.
 
 This remix keeps the licence of the original: [CC BY-NC-SA 4.0](LICENSE). Credit sdvn and this remix, do not use it
